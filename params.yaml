@@ -1,2 +1,2 @@
 train:
-  algorithm: logistic
+  algorithm: forest
