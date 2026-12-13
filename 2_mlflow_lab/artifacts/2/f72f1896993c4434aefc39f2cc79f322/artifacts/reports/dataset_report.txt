@@ -1,0 +1,2 @@
+Training rows: 240
+Test rows: 80

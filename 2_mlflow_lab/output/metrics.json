@@ -1,0 +1,10 @@
+{
+  "logistic": {
+    "accuracy": 0.738,
+    "f1": 0.632
+  },
+  "forest": {
+    "accuracy": 0.713,
+    "f1": 0.623
+  }
+}
